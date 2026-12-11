@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halea | The hairstyle that suits you, and the stylist who can do it</title>
+  <meta name="description" content="Halea is a hair app. Answer three questions about your face and hair, see the styles that suit you, and find stylists who can do them. Coming soon. Join the waitlist.">
+  <meta name="theme-color" content="#FCFAFF">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Halea">
+  <meta property="og:title" content="Halea | The hairstyle that suits you, and the stylist who can do it">
+  <meta property="og:description" content="Three questions. Then the styles that suit you, and someone who can do them. Join the Halea waitlist.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- After you have a domain, add: <link rel="canonical" href="https://YOURDOMAIN/"> and make og:image a full https URL -->
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/orchid-full.webp" as="image">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Halea",
+    "parentOrganization": { "@type": "Organization", "name": "Lumarae Labs Ltd" },
+    "email": "support@halea.app",
+    "logo": "assets/images/halea-logo-violet.svg"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__brand" href="#top" aria-label="Halea, back to top">
+        <img src="assets/images/halea-logo-violet.svg" alt="Halea" width="104" height="40">
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+        <span class="visually-hidden">Menu</span>
+        <span class="nav__bar" aria-hidden="true"></span>
+        <span class="nav__bar" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu" data-nav-menu>
+        <ul class="nav__links">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#identity">Hair identity</a></li>
+          <li><a href="#stylists">Stylists</a></li>
+          <li><a href="#edit">The edit</a></li>
+        </ul>
+        <a class="btn btn--violet btn--sm" href="#waitlist">Join the waitlist</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO: what Halea is, the app, one action -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title">The hairstyle that suits you, and the stylist who can do it.</h1>
+          <p class="hero__lede">
+            Halea is a hair app. Answer three questions about your face and your hair,
+            see the styles that suit you, and find stylists whose work matches the look.
+          </p>
+
+          <form class="mini-form" data-waitlist-form novalidate>
+            <div class="mini-form__row">
+              <label class="visually-hidden" for="hero-email">Email address</label>
+              <input id="hero-email" name="EMAIL" type="email" autocomplete="email" inputmode="email" placeholder="Your email address" required>
+              <input type="hidden" name="ROLE" value="hair-lover">
+              <button class="btn btn--violet" type="submit">Get early access</button>
+            </div>
+            <label class="consent">
+              <input type="checkbox" name="OPT_IN" value="1" required>
+              <span>Email me about early access and launch news. Unsubscribe any time. <a href="privacy.html">Privacy policy</a>.</span>
+            </label>
+            <input class="visually-hidden" type="text" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+          </form>
+          <p class="hero__soon">Coming soon. Free to join.</p>
+        </div>
+
+        <figure class="hero__visual" aria-label="">
+          <div class="pop">
+            <div class="pop__frame"><img class="pop__img" src="assets/images/orchid-full.webp" width="736" height="771" fetchpriority="high"
+                 alt="A smiling woman with dark hair and a pink orchid tucked behind her ear"></div>
+            <img class="pop__img pop__cut" src="assets/images/orchid-cut.webp" width="736" height="771" alt="" aria-hidden="true">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. HOW IT WORKS -->
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <h2 class="section-title" id="how-title">Three questions. Then everything fits.</h2>
+        <ol class="steps">
+          <li>
+            <span class="steps__n">1</span>
+            <h3>Tell us about you</h3>
+            <p>Your face shape, your hair and what you want from it. That becomes your hair identity.</p>
+          </li>
+          <li>
+            <span class="steps__n">2</span>
+            <h3>See what suits you</h3>
+            <p>Styles, products and techniques picked around you, not around whatever is trending.</p>
+          </li>
+          <li>
+            <span class="steps__n">3</span>
+            <h3>Find who can do it</h3>
+            <p>Stylists whose work matches the look you're after, a tap away from their booking page.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. HAIR IDENTITY -->
+    <section class="section identity" id="identity" aria-labelledby="identity-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="identity-title">Know your face. Know your hair.</h2>
+          <p class="section-lede">A small taste of what the quiz looks at. Tap one to see what it means for you.</p>
+        </div>
+
+        <div class="picker" data-picker>
+          <p class="picker__label" id="face-label">Face shape</p>
+          <div class="picker__chips" role="tablist" aria-labelledby="face-label">
+            <button role="tab" aria-selected="true" aria-controls="face-tip" data-tip="Balanced proportions, so most cuts and lengths work. Have fun with fringes and partings.">Oval</button>
+            <button role="tab" aria-selected="false" aria-controls="face-tip" data-tip="Length past the chin and a little height at the crown help lengthen the face.">Round</button>
+            <button role="tab" aria-selected="false" aria-controls="face-tip" data-tip="Soft layers, waves and side partings soften a strong jaw.">Square</button>
+            <button role="tab" aria-selected="false" aria-controls="face-tip" data-tip="Volume around the jaw, like a lob or a curtain fringe, balances a wider forehead.">Heart</button>
+            <button role="tab" aria-selected="false" aria-controls="face-tip" data-tip="Fringes and volume at the sides add width. Very long, flat lengths stretch it further.">Long</button>
+          </div>
+          <p class="picker__tip" id="face-tip" role="tabpanel" aria-live="polite" data-tip-out>Balanced proportions, so most cuts and lengths work. Have fun with fringes and partings.</p>
+        </div>
+
+        <div class="picker" data-picker>
+          <p class="picker__label" id="pattern-label">Hair pattern</p>
+          <div class="picker__chips" role="tablist" aria-labelledby="pattern-label">
+            <button role="tab" aria-selected="true" aria-controls="pattern-tip" data-tip="Lies flat from root to tip. Shine comes easily; volume and hold take a little more work.">Straight</button>
+            <button role="tab" aria-selected="false" aria-controls="pattern-tip" data-tip="A loose S-shape. Prone to frizz when it's weighed down or brushed out.">Wavy</button>
+            <button role="tab" aria-selected="false" aria-controls="pattern-tip" data-tip="Defined loops and spirals that love moisture and less friction.">Curly</button>
+            <button role="tab" aria-selected="false" aria-controls="pattern-tip" data-tip="Tight coils and zigzags. The most fragile pattern, so gentle handling and moisture matter most.">Coily</button>
+          </div>
+          <p class="picker__tip" id="pattern-tip" role="tabpanel" aria-live="polite" data-tip-out>Lies flat from root to tip. Shine comes easily; volume and hold take a little more work.</p>
+        </div>
+
+        <p class="small-print">General guidance only. Your Halea quiz takes far more into account, from density to how your hair behaves day to day.</p>
+      </div>
+    </section>
+
+    <!-- 4. STYLISTS -->
+    <section class="section stylists" id="stylists" aria-labelledby="stylists-title">
+      <div class="container split">
+        <figure class="breakout">
+          <div class="breakout__frame"><img src="assets/images/wind.webp" width="900" height="1125" loading="lazy" alt="A woman with long, wavy hair blowing in the wind"></div>
+          <img class="breakout__pop" src="assets/images/wind-cut.webp" width="900" height="1125" loading="lazy" alt="">
+        </figure>
+        <div>
+          <h2 class="section-title" id="stylists-title">The right hands for your look.</h2>
+          <p class="section-lede">Knowing what you want is half of it. The other half is finding someone who knows how to do it.</p>
+          <dl class="facts">
+            <div><dt>Halea verified</dt><dd>Every stylist will be reviewed by our team before they're featured.</dd></div>
+            <div><dt>Work first</dt><dd>Browse a stylist's portfolio before you choose.</dd></div>
+            <div><dt>Straight to booking</dt><dd>Go from their profile to their booking page.</dd></div>
+          </dl>
+          <p class="aside">Stylist or salon owner? <a href="#waitlist" data-role-link="stylist">Register your interest</a> and we'll be in touch.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THE EDIT -->
+    <section class="section edit" id="edit" aria-labelledby="edit-title">
+      <div class="container split split--reverse">
+        <figure class="edit__photo">
+          <img src="assets/images/comb-800.webp" width="800" height="1000" loading="lazy" alt="Strands of dark hair running through a clear fine-tooth comb">
+        </figure>
+        <div>
+          <h2 class="section-title" id="edit-title">A weekly edit, made around your hair.</h2>
+          <p class="section-lede">No endless feed. Each week, Halea will gather what's worth your time and filter it through what suits you.</p>
+          <ol class="contents">
+            <li><span>01</span>Trends worth trying</li>
+            <li><span>02</span>New launches</li>
+            <li><span>03</span>Ideas for your texture</li>
+            <li><span>04</span>Stylists to know</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WAITLIST (dark, like the app) -->
+    <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
+      <div class="container waitlist__inner">
+        <h2 class="waitlist__title" id="waitlist-title">Step into your halo.</h2>
+        <p class="waitlist__lede">Join the waitlist and we'll let you know the moment Halea is ready for you.</p>
+
+        <form class="waitlist__form" data-waitlist-form novalidate>
+          <div class="field-row">
+            <label class="visually-hidden" for="wl-email">Email address</label>
+            <input id="wl-email" name="EMAIL" type="email" autocomplete="email" inputmode="email" placeholder="Your email address" required>
+            <label class="visually-hidden" for="wl-role">I am</label>
+            <select id="wl-role" name="ROLE" data-role-select>
+              <option value="hair-lover">For my own hair</option>
+              <option value="stylist">I'm a stylist</option>
+              <option value="salon">I own a salon</option>
+            </select>
+            <button class="btn btn--violet" type="submit">Join the waitlist</button>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="OPT_IN" value="1" required>
+            <span>Email me about early access and launch news. Unsubscribe any time. <a href="privacy.html">Privacy policy</a>.</span>
+          </label>
+          <input class="visually-hidden" type="text" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <a class="footer__brand" href="#top" aria-label="Halea, back to top"><img src="assets/images/halea-logo-violet.svg" alt="Halea" width="104" height="40" loading="lazy"></a>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="#how">About</a></li>
+          <li><a href="mailto:support@halea.app">support@halea.app</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="terms.html">Terms of use</a></li>
+          <li><a href="delete-account.html">Delete your account</a></li>
+        </ul>
+      </nav>
+      <!-- Social links: add each URL, then remove the "hidden" attribute -->
+      <ul class="footer__links" aria-label="Halea on social media" hidden>
+        <li><a href="#" rel="noopener" target="_blank">Instagram</a></li>
+        <li><a href="#" rel="noopener" target="_blank">TikTok</a></li>
+        <li><a href="#" rel="noopener" target="_blank">Pinterest</a></li>
+      </ul>
+    </div>
+    <div class="container footer__legal">
+      <p>&copy; <span data-year>2026</span> Lumarae Labs Ltd. Halea is a product of Lumarae Labs Ltd, registered in England and Wales, company no. 17376693. Registered office: 128 City Road, London EC1V 2NX.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
